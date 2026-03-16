@@ -30,6 +30,11 @@ body{
 #container{
     position:relative;
     display:inline-block;
+    overflow:hidden;
+}
+
+#mapWrapper{
+    transform-origin:top left;
 }
 
 #map{
@@ -100,6 +105,10 @@ body{
 
 <div id="content">
 <div id="container">
+    <div id="mapWrapper">
+        <img id="map" src="map.png">
+    </div>
+</div>
 <img id="map" src="map.png">
 <div id="hover"></div>
 </div>
@@ -320,6 +329,8 @@ document.getElementById("applyFilters").onclick = () => {
     correct = 0;
     attempted = 0;
 
+    zoomToStations();
+
     showHint();
 
 };
@@ -368,6 +379,70 @@ function buildZoneFilters(){
         container.appendChild(document.createTextNode(" "));
 
     });
+
+}
+
+function zoomToStations(){
+
+    let minX = 1;
+    let minY = 1;
+    let maxX = 0;
+    let maxY = 0;
+
+    for(const name of stationList){
+
+        for(const p of stations[name].points){
+
+            if(p.x < minX) minX = p.x;
+            if(p.y < minY) minY = p.y;
+            if(p.x > maxX) maxX = p.x;
+            if(p.y > maxY) maxY = p.y;
+
+        }
+
+    }
+
+    /* add padding */
+
+    const pad = 0.05;
+
+    minX -= pad;
+    minY -= pad;
+    maxX += pad;
+    maxY += pad;
+
+    if(minX < 0) minX = 0;
+    if(minY < 0) minY = 0;
+    if(maxX > 1) maxX = 1;
+    if(maxY > 1) maxY = 1;
+
+    applyZoom(minX,maxX,minY,maxY);
+
+}
+
+function applyZoom(minX,maxX,minY,maxY){
+
+    const map = document.getElementById("map");
+    const wrapper = document.getElementById("mapWrapper");
+
+    const rect = map.getBoundingClientRect();
+
+    const width = rect.width;
+    const height = rect.height;
+
+    const boxWidth = (maxX - minX) * width;
+    const boxHeight = (maxY - minY) * height;
+
+    const scaleX = width / boxWidth;
+    const scaleY = height / boxHeight;
+
+    const scale = Math.min(scaleX,scaleY);
+
+    const tx = -minX * width;
+    const ty = -minY * height;
+
+    wrapper.style.transform =
+        `scale(${scale}) translate(${tx}px,${ty}px)`;
 
 }
 
