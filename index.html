@@ -117,6 +117,7 @@ let attempted = 0;
 const map = document.getElementById("map");
 const container = document.getElementById("container");
 const hint = document.getElementById("hint");
+let completedStations = new Set();
 
 const hoverCircle = document.createElement("div");
 hoverCircle.className = "hoverCircle";
@@ -229,6 +230,9 @@ map.addEventListener("click", e=>{
     const py = e.clientY - rect.top;
 
     const n = nearestPoint(px,py);
+    if(completedStations.has(n.station)){
+        return;
+    }
 
     const correctStation = stationList[index];
 
@@ -240,9 +244,13 @@ map.addEventListener("click", e=>{
 
         reveal(correctStation,"green");
 
+        completedStations.add(correctStation);
+
     } else {
 
         reveal(correctStation,"red");
+
+        completedStations.add(correctStation);
 
     }
 
