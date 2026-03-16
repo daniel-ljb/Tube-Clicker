@@ -1,0 +1,507 @@
+C8;Abbey Road;2/3
+E8;Abbey Wood;4
+D2;Acton Central;3
+C2;Acton Main Line;3
+D2;Acton Town;3
+F8;Addington Village;Special
+F8;Addiscombe;Special
+C6;Aldgate;1
+C6;Aldgate East;1
+D7;All Saints;2
+C2;Alperton;4
+A1;Amersham;9
+F5;Ampere Way;Special
+E6;Anerley;4
+C5;Angel;1
+B5;Archway;2/3
+F8;Arena;Special
+A6;Arnos Grove;4
+B6;Arsenal;2
+F8;Avenue Road;Special
+C4;Baker Street;1
+F4;Balham;3
+D6;Bank;1
+C5;Barbican;1
+C8;Barking;4
+C9;Barking Riverside;4
+B8;Barkingside;4
+D3;Barons Court;2
+E4;Battersea Power Station;1
+C3;Bayswater;1
+E8;Beckenham Hill;4
+F9;Beckenham Junction;Special
+F9;Beckenham Road;Special
+E8;Beckton;3
+D8;Beckton Park;3
+C9;Becontree;5
+F5;Beddington Lane;Special
+F4;Belgrave Walk;Special
+E7;Bellingham;3
+B5;Belsize Park;2
+D6;Bermondsey;2
+C7;Bethnal Green;2
+E9;Bickley;5
+F8;Birkbeck;Special
+D5;Blackfriars;1
+F8;Blackhorse Lane;Special
+B7;Blackhorse Road;3
+D7;Blackwall;2
+C4;Bond Street;1
+D5;Borough;1
+D1;Boston Manor;4
+A6;Bounds Green;3/4
+C7;Bow Church;2
+C7;Bow Road;2
+B4;Brent Cross;3
+B4;Brent Cross West;3
+B9;Brentwood;9
+E5;Brixton;2
+E6;Brockley;2
+C7;Bromley-by-Bow;2/3
+E9;Bromley South;5
+B3;Brondesbury;2
+B3;Brondesbury Park;2
+B6;Bruce Grove;3
+A8;Buckhurst Hill;5
+C1;Burnham;Special
+A4;Burnt Oak;4
+A6;Bush Hill Park;5
+A3;Bushey;8
+B5;Caledonian Road;2
+B6;Caledonian Road & Barnsbury;2
+C7;Cambridge Heath;2
+B5;Camden Road;2
+C5;Camden Town;2
+D6;Canada Water;2
+D7;Canary Wharf;2
+D8;Canning Town;2/3
+D5;Cannon Street;1
+C6;Canonbury;2
+B3;Canons Park;5
+A3;Carpenders Park;7
+F4;Carshalton;5
+F7;Catford;3
+F6;Centrale;Special
+B9;Chadwell Heath;5
+A1;Chalfont & Latimer;8
+B5;Chalk Farm;2
+D5;Chancery Lane;1
+D5;Charing Cross;1
+E8;Charlton;3
+A1;Chesham;9
+A7;Cheshunt;8
+B8;Chigwell;4
+A7;Chingford;5
+D2;Chiswick Park;3
+A2;Chorleywood;7
+F6;Church Street;Special
+C5;City Thameslink;1
+E4;Clapham Common;2
+E4;Clapham High Street;2
+E4;Clapham Junction;2
+E4;Clapham North;2
+E4;Clapham South;2/3
+B7;Clapton;2/3
+A6;Cockfosters;5
+A4;Colindale;4
+F4;Colliers Wood;3
+F8;Coombe Lane;Special
+F6;Coulsdon South;6
+D5;Covent Garden;1
+B4;Cricklewood;3
+F7;Crofton Park;3
+E7;Crossharbour;2
+B5;Crouch Hill;3
+A2;Croxley;7
+F6;Crystal Palace;3/4
+D8;Custom House;3
+E7;Cutty Sark for Maritime Greenwich;2/3
+E8;Cyprus;3
+C9;Dagenham East;5
+C9;Dagenham Heathway;5
+C6;Dalston Junction;2
+B6;Dalston Kingsland;2
+E9;Dartford;8
+A8;Debden;6
+E5;Denmark Hill;2
+E7;Deptford;2
+E7;Deptford Bridge;2/3
+C7;Devons Road;2
+B3;Dollis Hill;3
+E3;Dundonald Road;Special
+D2;Ealing Broadway;3
+D2;Ealing Common;3
+D3;Earls Court;1/2
+D3;East Acton;2
+F7;East Croydon;5/Special
+B5;East Finchley;3
+C8;East Ham;3/4
+D8;East India;2/3
+E3;East Putney;2/3
+B2;Eastcote;5
+A4;Edgware;5
+C3;Edgware Road (Bakerloo);1
+C4;Edgware Road (Circle, District, HSC);1
+A6;Edmonton Green;4
+E5;Elephant & Castle;1/2
+F8;Elmers End;Special
+C9;Elm Park;6
+A4;Elstree & Borehamwood;6
+E7;Elverson Road;2/3
+D5;Embankment;1
+B9;Emerson Park;6
+A6;Enfield Town;5
+A8;Epping;6
+C5;Euston;1
+C5;Euston Square;1
+B8;Fairlop;4
+C5;Farringdon;1
+F8;Fieldway;Special
+B5;Finchley Central;4
+C4;Finchley Road;2
+B4;Finchley Road & Frognal;2
+B6;Finsbury Park;2
+B8;Forest Gate;3
+E6;Forest Hill;3
+D3;Fulham Broadway;2
+E8;Gallions Reach;3
+B8;Gants Hill;4
+F6;George Street;Special
+B9;Gidea Park;6
+D4;Gloucester Road;1
+B4;Golders Green;3
+D3;Goldhawk Road;2
+C5;Goodge Street;1
+B9;Goodmayes;4
+B5;Gospel Oak;2
+B8;Grange Hill;4
+F8;Gravel Hill;Special
+C4;Great Portland Street;1
+D4;Green Park;1
+C1;Greenford;4
+E7;Greenwich;2/3
+D2;Gunnersbury;3
+F5;Hackbridge;4
+C7;Hackney Central;2
+C7;Hackney Downs;2
+C7;Hackney Wick;2
+C6;Haggerston;2
+B8;Hainault;4
+D3;Hammersmith;2
+B4;Hampstead;2/3
+B4;Hampstead Heath;2
+C2;Hanger Lane;3
+D1;Hanwell;4
+B3;Harlesden;3
+B9;Harold Wood;6
+B6;Harringay Green Lanes;3
+F8;Harrington Road;Special
+B3;Harrow & Wealdstone;5
+B2;Harrow-on-the-Hill;5
+A3;Hatch End;6
+E1;Hatton Cross;5/6
+F4;Haydons Road;3
+D1;Hayes & Harlington;5
+A3;Headstone Lane;5
+E1;Heathrow Terminals 2&3;6
+E1;Heathrow Terminal 4;6
+E1;Heathrow Terminal 5;6
+B4;Hendon;3/4
+B4;Hendon Central;3/4
+E5;Herne Hill;2/3
+D7;Heron Quays;2
+A5;High Barnet;5
+D3;High Street Kensington;1
+B7;Highams Park;4
+B6;Highbury & Islington;2
+B5;Highgate;3
+B1;Hillingdon;6
+C5;Holborn;1
+D3;Holland Park;2
+B6;Holloway Road;2
+C7;Homerton;2
+E6;Honor Oak Park;3
+C9;Hornchurch;6
+D1;Hounslow Central;4
+D1;Hounslow East;4
+D1;Hounslow West;5
+C6;Hoxton;1/2
+D4;Hyde Park Corner;1
+B1;Ickenham;6
+D8;IFS Cloud Greenwich Peninsula;Special
+D8;IFS Cloud Royal Docks;Special
+B8;Ilford;4
+E4;Imperial Wharf;2
+E7;Island Gardens;2
+C1;Iver;Special
+E5;Kennington;1/2
+C3;Kensal Green;2
+B3;Kensal Rise;2
+D3;Kensington (Olympia);2
+B5;Kentish Town;2
+B5;Kentish Town West;2
+B3;Kenton;4
+E2;Kew Gardens;3/4
+B4;Kilburn;2
+C3;Kilburn High Road;2
+C3;Kilburn Park;2
+E8;King George V;3
+F8;King Henrys Drive;Special
+C5;Kings Cross St Pancras International;1
+B3;Kingsbury;4
+D4;Knightsbridge;1
+C3;Ladbroke Grove;2
+E5;Lambeth North;1
+D4;Lancaster Gate;1
+D7;Langdon Park;2
+C1;Langley;Special
+C3;Latimer Road;2
+F7;Lebanon Road;Special
+D5;Leicester Square;1
+E7;Lewisham;2/3
+B8;Leyton;3
+B7;Leyton Midland Road;3
+B8;Leytonstone;3/4
+B8;Leytonstone High Road;3
+D7;Limehouse;2
+C6;Liverpool Street;1
+F8;Lloyd Park;Special
+D6;London Bridge;1
+E8;London City Airport;3
+C7;London Fields;2
+E5;Loughborough Junction;2
+A8;Loughton;6
+C3;Maida Vale;2
+B1;Maidenhead;Special
+B6;Manor House;2/3
+B8;Manor Park;3/4
+D5;Mansion House;1
+C4;Marble Arch;1
+C8;Maryland;3
+C4;Marylebone;1
+E8;Maze Hill;3
+F3;Merton Park;Special
+C7;Mile End;2
+A4;Mill Hill Broadway;4
+A5;Mill Hill East;4
+F5;Mitcham;Special
+F5;Mitcham Eastfields;3
+F5;Mitcham Junction;4/Special
+D6;Monument;1
+A2;Moor Park;6/7
+C6;Moorgate;1
+F3;Morden;4
+F4;Morden Road;Special
+F3;Morden South;4
+C5;Mornington Crescent;2
+E7;Mudchute;2
+B3;Neasden;3
+F8;New Addington;Special
+A5;New Barnet;5
+E6;New Cross;2
+E6;New Cross Gate;2
+A5;New Southgate;4
+B8;Newbury Park;4
+E4;Nine Elms;1
+D3;North Acton;2/3
+C2;North Ealing;3
+D7;North Greenwich;2/3
+B2;North Harrow;5
+B3;North Wembley;4
+D1;Northfields;3
+B1;Northolt;5
+B3;Northwick Park;4
+B2;Northwood;6
+B2;Northwood Hills;6
+F6;Norwood Junction;4
+D3;Notting Hill Gate;1/2
+E6;Nunhead;2
+A5;Oakleigh Park;4
+A6;Oakwood;5
+C6;Old Street;1
+F9;Orpington;6
+D1;Osterley;4
+E5;Oval;2
+C4;Oxford Circus;1
+C4;Paddington;1
+C2;Park Royal;3
+E3;Parsons Green;2
+E6;Peckham Rye;2
+E6;Penge West;4
+C2;Perivale;4
+E9;Petts Wood;5
+F4;Phipps Bridge;Special
+D5;Piccadilly Circus;1
+E4;Pimlico;1
+B2;Pinner;5
+C8;Plaistow;3
+E8;Plumstead;4
+D8;Pontoon Dock;3
+D7;Poplar;2
+B3;Preston Road;4
+D8;Prince Regent;3
+C7;Pudding Mill Lane;2/3
+F6;Purley;6
+E3;Putney Bridge;2
+C3;Queens Park;2
+E6;Queens Road Peckham;2
+B3;Queensbury;4
+D4;Queensway;1
+E8;Ravensbourne;4
+D3;Ravenscourt Park;2
+B2;Rayners Lane;5
+B1;Reading;Special
+B7;Rectory Road;2
+B8;Redbridge;4
+F6;Reeves Corner;Special
+C4;Regents Park;1
+E2;Richmond;4
+A2;Rickmansworth;7
+B8;Roding Valley;4
+B9;Romford;6
+D6;Rotherhithe;2
+D8;Royal Albert;3
+C3;Royal Oak;2
+D8;Royal Victoria;3
+B1;Ruislip;6
+B1;Ruislip Gardens;5
+B2;Ruislip Manor;6
+C5;Russell Square;1
+F3;St Helier;4
+B7;St James Street;3
+D4;St James's Park;1
+C4;St Johns Wood;2
+E9;St Mary Cray;6
+D5;St Pauls;1
+F7;Sandilands;Special
+B8;Seven Kings;4
+B6;Seven Sisters;3
+D6;Shadwell;2
+B9;Shenfield;Special
+D3;Shepherds Bush;2
+D3;Shepherds Bush Market;2
+C6;Shoreditch High Street;1
+E8;Shortlands;4
+A6;Silver Street;4
+E9;Slade Green;6
+D4;Sloane Square;1
+C1;Slough;Special
+B8;Snaresbrook;4
+D2;South Acton;3
+F7;South Croydon;5
+D2;South Ealing;3
+C4;South Hampstead;2
+B2;South Harrow;5
+D4;South Kensington;1
+B3;South Kenton;4
+F3;South Merton;4
+D7;South Quay;2
+B1;South Ruislip;5
+B7;South Tottenham;3
+F4;South Wimbledon;3/4
+B8;South Woodford;4
+D1;Southall;4
+A6;Southbury;5
+E3;Southfields;3
+A6;Southgate;4
+D5;Southwark;1
+D3;Stamford Brook;2
+B6;Stamford Hill;3
+A3;Stanmore;5
+D8;Star Lane;2/3
+C7;Stepney Green;2
+E4;Stockwell;2
+B6;Stoke Newington;2
+B3;Stonebridge Park;3
+C8;Stratford;2/3
+C8;Stratford High Street;2/3
+B7;Stratford International;2/3
+F5;Streatham;3
+B2;Sudbury Hill;4
+C2;Sudbury Town;4
+D6;Surrey Quays;2
+F4;Sutton;5
+F3;Sutton Common;4
+E9;Swanley;8
+C4;Swiss Cottage;2
+E6;Sydenham;3
+B1;Taplow;Special
+D5;Temple;1
+A7;Theobalds Grove;7
+F5;Therapia Lane;Special
+A8;Theydon Bois;6
+F4;Tooting;3
+F4;Tooting Bec;3
+F4;Tooting Broadway;3
+C5;Tottenham Court Road;1
+B7;Tottenham Hale;3
+A5;Totteridge & Whetstone;4
+D6;Tower Gateway;1
+D6;Tower Hill;1
+B5;Tufnell Park;2
+E5;Tulse Hill;3
+A7;Turkey Street;6
+D2;Turnham Green;2/3
+B6;Turnpike Lane;3
+B1;Twyford;Special
+C9;Upminster;6
+C9;Upminster Bridge;6
+C8;Upney;4
+B5;Upper Holloway;2
+C8;Upton Park;3
+B1;Uxbridge;6
+E4;Vauxhall;1/2
+D4;Victoria;1
+F6;Waddon Marsh;Special
+B7;Walthamstow Central;3
+B7;Walthamstow Queens Road;3
+F6;Wandle Park;Special
+E4;Wandsworth Road;2
+B8;Wanstead;4
+C8;Wanstead Park;3
+D6;Wapping;2
+C5;Warren Street;1
+C3;Warwick Avenue;2
+D5;Waterloo;1
+A2;Watford;7
+A3;Watford High Street;8
+A3;Watford Junction;Special
+F6;Wellesley Road;Special
+B3;Wembley Central;4
+B3;Wembley Park;4
+D2;West Acton;3
+D3;West Brompton;2
+F6;West Croydon;5/Special
+C1;West Drayton;6
+D1;West Ealing;3
+A5;West Finchley;4
+C8;West Ham;2/3
+B4;West Hampstead;2
+B4;West Hampstead Thameslink;2
+B2;West Harrow;5
+D7;West India Quay;2
+D3;West Kensington;2
+A1;West Ruislip;6
+D8;West Silvertown;3
+F4;West Sutton;5
+C3;Westbourne Park;2
+E8;Westcombe Park;3
+D7;Westferry;2
+D4;Westminster;1
+D3;White City;2
+B6;White Hart Lane;3
+C6;Whitechapel;2
+B3;Willesden Green;2/3
+B3;Willesden Junction;2/3
+E3;Wimbledon;3
+F3;Wimbledon Chase;3
+E3;Wimbledon Park;3
+B6;Wood Green;3
+D3;Wood Lane;2
+B7;Wood Street;4
+B8;Woodford;4
+C8;Woodgrange Park;3/4
+F8;Woodside;Special
+A5;Woodside Park;4
+E8;Woolwich;4
+E8;Woolwich Arsenal;4
