@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Station Map Quiz</title>
-
     <style>
         body {
             font-family: Arial;
@@ -55,6 +54,18 @@
             margin-right: 10px;
         }
 
+        .label {
+            position: absolute;
+            transform: translate(-50%, -120%);
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 4px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+
         .point {
             position: absolute;
             width: 8px;
@@ -80,34 +91,45 @@
             transform: translate(-50%, -50%);
             pointer-events: none;
         }
+
+        @keyframes pulseRed {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+                box-shadow: 0 0 0px red;
+            }
+
+            50% {
+                transform: translate(-50%, -50%) scale(1.6);
+                box-shadow: 0 0 12px red;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                box-shadow: 0 0 0px red;
+            }
+        }
+
+        .pulse-red {
+            animation: pulseRed 0.6s ease-in-out infinite;
+        }
     </style>
 </head>
 
 <body>
-
     <div id="hint">Loading quiz...</div>
-
     <div id="controls">
-
         <button id="toggleFilters">Filters ▾</button>
-
         <div id="filterPanel">
-
             <div id="zoneFilters"></div>
-
             <button id="applyFilters">Start Quiz</button>
-
         </div>
-
     </div>
-
     <div id="content">
         <div id="container">
             <img id="map" src="map.png">
             <div id="hover"></div>
         </div>
     </div>
-
     <script>
 
         let index = 0;
@@ -122,7 +144,6 @@
         const hoverCircle = document.createElement("div");
         hoverCircle.className = "hoverCircle";
         container.appendChild(hoverCircle);
-
 
         /* LOAD DATA */
 
@@ -149,7 +170,6 @@
 
         showHint();
 
-
         /* GET PIXEL POSITION FROM % */
 
         function percentToPixel(p) {
@@ -160,9 +180,7 @@
                 x: p.x * rect.width,
                 y: p.y * rect.height
             };
-
         }
-
 
         /* FIND NEAREST POINT */
 
@@ -175,6 +193,9 @@
             const rect = map.getBoundingClientRect();
 
             for (const station in stations) {
+
+                // skip already completed stations
+                if (completedStations.has(station)) continue;
 
                 for (const p of stations[station].points) {
 
@@ -191,15 +212,11 @@
                         bestStation = station;
                         bestPoint = { x, y };
                     }
-
                 }
-
             }
 
             return { station: bestStation, point: bestPoint };
-
         }
-
 
         /* MOUSE MOVE PREVIEW */
 
@@ -212,11 +229,11 @@
 
             const n = nearestPoint(px, py);
 
+            if (!n.point) return;
+
             hoverCircle.style.left = n.point.x + "px";
             hoverCircle.style.top = n.point.y + "px";
-
         });
-
 
         /* CLICK */
 
@@ -245,21 +262,43 @@
                 reveal(correctStation, "green");
 
                 completedStations.add(correctStation);
-
             } else {
 
                 reveal(correctStation, "red");
 
                 completedStations.add(correctStation);
-
             }
 
             index++;
 
             showHint();
-
         });
 
+        container.addEventListener("click", function (e) {
+
+            if (!e.target.classList.contains("point")) return;
+
+            const station = e.target.dataset.station;
+
+            showLabel(e.target, station);
+        });
+
+        function showLabel(element, text) {
+
+            const label = document.createElement("div");
+
+            label.className = "label";
+            label.innerText = text;
+
+            label.style.left = element.style.left;
+            label.style.top = element.style.top;
+
+            container.appendChild(label);
+
+            setTimeout(() => {
+                label.remove();
+            }, 1000);
+        }
 
         /* DRAW RESULT POINTS */
 
@@ -275,15 +314,23 @@
                 const y = p.y * rect.height;
 
                 dot.className = "point " + color;
+                dot.dataset.station = station;
+
                 dot.style.left = x + "px";
                 dot.style.top = y + "px";
 
+                // if wrong → pulse first
+                if (color === "red") {
+                    dot.classList.add("pulse-red");
+
+                    setTimeout(() => {
+                        dot.classList.remove("pulse-red");
+                    }, 3000);
+                }
+
                 container.appendChild(dot);
-
             }
-
         }
-
 
         /* SHOW HINT */
 
@@ -293,16 +340,13 @@
 
                 hint.innerText =
                     "Finished! Score: " + correct + " / " + attempted;
-
             } else {
 
                 const name = stationList[index];
 
                 hint.innerText =
                     name + "   |   Score: " + correct + " / " + attempted;
-
             }
-
         }
 
         document.getElementById("toggleFilters").onclick = () => {
@@ -311,9 +355,7 @@
 
             panel.style.display =
                 panel.style.display === "none" ? "block" : "none";
-
         };
-
 
         document.getElementById("applyFilters").onclick = () => {
 
@@ -323,6 +365,8 @@
             stationList = Object.keys(stations)
                 .filter(name => selected.includes(stations[name].zone));
 
+            document.querySelectorAll(".point").forEach(p => p.remove());
+            completedStations.clear();
             shuffleStations();
 
             index = 0;
@@ -330,9 +374,7 @@
             attempted = 0;
 
             showHint();
-
         };
-
 
         function shuffleStations() {
 
@@ -342,9 +384,7 @@
 
                 [stationList[i], stationList[j]] =
                     [stationList[j], stationList[i]];
-
             }
-
         }
 
         function buildZoneFilters() {
@@ -375,13 +415,9 @@
                 container.appendChild(label);
 
                 container.appendChild(document.createTextNode(" "));
-
             });
-
         }
-
     </script>
-
 </body>
 
 </html>
